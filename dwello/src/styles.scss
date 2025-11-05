@@ -1,0 +1,27 @@
+/* Global theme */
+:root {
+  --bg: #fff7f1;
+  --ink: #2a190f;
+  --muted: #7c685d;
+  --card: #f5eae2;
+}
+
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Utility */
+.btn {
+  cursor: pointer;
+}

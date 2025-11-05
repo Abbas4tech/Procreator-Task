@@ -1,0 +1,16 @@
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, max-content);
+  gap: 28px;
+  .item {
+    display: grid;
+    gap: 4px;
+    strong {
+      font-size: 28px;
+      color: #2a190f;
+    }
+    span {
+      color: #7c685d;
+    }
+  }
+}

@@ -1,0 +1,20 @@
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.card {
+  background: #f5eae2;
+  border-radius: 16px;
+  padding: 18px;
+  display: grid;
+  gap: 8px;
+  h5 {
+    margin: 0;
+    color: #2a190f;
+  }
+  p {
+    margin: 0;
+    color: #7c685d;
+  }
+}

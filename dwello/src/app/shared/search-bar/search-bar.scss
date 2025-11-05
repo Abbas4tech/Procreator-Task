@@ -1,0 +1,42 @@
+.search-bar {
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  border-radius: 16px;
+  padding: 16px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) auto auto;
+  gap: 12px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  label {
+    font-size: 12px;
+    color: #7c685d;
+    margin-bottom: 6px;
+  }
+  input,
+  select {
+    border: 1px solid #eadad0;
+    border-radius: 12px;
+    padding: 10px 12px;
+    background: #f9f6f3;
+  }
+}
+
+.btn {
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 12px;
+  border: 1px solid #eadad0;
+  &.primary {
+    background: #2a190f;
+    color: #fff;
+    border-color: #2a190f;
+  }
+  &.ghost {
+    background: #fff;
+    color: #2a190f;
+  }
+}

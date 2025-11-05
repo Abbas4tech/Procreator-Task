@@ -1,0 +1,41 @@
+.site-footer {
+  background: #f2e6dd;
+  padding: 56px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1.2fr 2fr;
+  gap: 40px;
+}
+
+.brand-col {
+  .logo {
+    font-weight: 800;
+    font-size: 22px;
+    color: #2a190f;
+    margin-bottom: 12px;
+  }
+  p {
+    color: #6a5448;
+  }
+}
+
+.links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  h4 {
+    margin: 0 0 10px;
+    color: #2a190f;
+  }
+  a {
+    display: block;
+    color: #6a5448;
+    text-decoration: none;
+    margin-bottom: 8px;
+  }
+}
